@@ -1,6 +1,6 @@
 # AIKDNA — KDNA Open Protocol & Toolchain
 
-[Website (`aikdna.com`)](https://aikdna.com) · [中文官网 (`aikdna.cn`)](https://aikdna.cn) · [Case Studies & Benchmarks](https://aikdna.com/en/explore/systems) · [中文案例与实测](https://aikdna.com/zh/explore/systems) · [KDNA Reader (macOS)](https://aikdna.com/en/downloads)
+[GitHub organization](https://github.com/ai-kdna) · [Website (`aikdna.com`)](https://aikdna.com) · [中文官网 (`aikdna.cn`)](https://aikdna.cn) · [Case Studies & Benchmarks](https://aikdna.com/en/explore/systems) · [中文案例与实测](https://aikdna.com/zh/explore/systems) · [KDNA Reader (macOS)](https://aikdna.com/en/downloads)
 
 **KDNA (`.kdna`) is an open, portable, permanently account-free file format for human thinking, judgment, and taste.**
 
