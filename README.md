@@ -12,12 +12,12 @@ Each `.kdna` work packages structured judgments—question, core claim, reasonin
 
 | Repository | Package / Releases | Role |
 | :--- | :--- | :--- |
-| [`aikdna/kdna`](https://github.com/aikdna/kdna) | `@aikdna/kdna-core@0.37.13` · `@aikdna/kdna-read@0.13.7` | Open Container `0.6.0` specification, schemas, conformance suites, Core admission/crypto SDK, and Selective Read SDK ([中文 README](https://github.com/aikdna/kdna/blob/main/README.zh.md)) |
-| [`aikdna/kdna-cli`](https://github.com/aikdna/kdna-cli) | `@aikdna/kdna-cli@0.47.3` | Official CLI (Node.js `>=22`, offline & account-free): `init`, `validate-input`, `create`, `review`, `doctor`, `explain`, `protect`, `unprotect`, `inspect`, `validate`, `read`, `diff`, `source-open`, `source-pack`, `convert` |
-| [`aikdna/kdna-skills`](https://github.com/aikdna/kdna-skills) | `@aikdna/kdna-mcp-server@0.8.8` | Agent Skills (`kdna-creator`, `kdna-loader`) for Claude Code / Cursor / Codex / Antigravity and optional local stdio MCP adapter |
-| [`aikdna/kdna-assets`](https://github.com/aikdna/kdna-assets) | [GitHub Releases](https://github.com/aikdna/kdna-assets/releases) | Official public `.kdna` works: bilingual *KDNA Whitepaper* `v1.0.2` (`CC BY 4.0`, 45 judgments) plus bilingual `human-writing-system` `v1.0.1` and `code-review-system` `v1.0.2` (`Apache-2.0`, 22 judgments each) |
-| [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) | Apache-2.0 source | Open-source desktop workstation for using KDNA files with an AI agent. Runs locally with your own model. |
-| [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) | [`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33) | Signed & Apple-notarized macOS Apple Silicon **KDNA Reader** binary releases and SHA-256 checksums (free offline built-in Whitepaper & local `.kdna`; optional free `AIKDNA ID` for multi-tab comparison) |
+| [`aikdna/kdna`](https://github.com/aikdna/kdna) | [`@aikdna/kdna-core`](https://www.npmjs.com/package/@aikdna/kdna-core) · [`@aikdna/kdna-read`](https://www.npmjs.com/package/@aikdna/kdna-read) | Open Container `0.6.0` specification, schemas, conformance suites, Core admission/crypto SDK, and Selective Read SDK ([中文 README](https://github.com/aikdna/kdna/blob/main/README.zh.md)) |
+| [`aikdna/kdna-cli`](https://github.com/aikdna/kdna-cli) | [`@aikdna/kdna-cli`](https://www.npmjs.com/package/@aikdna/kdna-cli) | Official CLI (Node.js `>=22`, offline & account-free): `init`, `validate-input`, `create`, `review`, `doctor`, `explain`, `protect`, `unprotect`, `inspect`, `validate`, `read`, `diff`, `source-open`, `source-pack`, `convert` |
+| [`aikdna/kdna-skills`](https://github.com/aikdna/kdna-skills) | [`@aikdna/kdna-mcp-server`](https://www.npmjs.com/package/@aikdna/kdna-mcp-server) | Agent Skills (`kdna-creator`, `kdna-loader`) for Claude Code / Cursor / Codex / Antigravity and optional local stdio MCP adapter |
+| [`aikdna/kdna-assets`](https://github.com/aikdna/kdna-assets) | [`kdna-whitepaper-2.1.0`](https://github.com/aikdna/kdna-assets/releases/tag/kdna-whitepaper-2.1.0) · [Releases](https://github.com/aikdna/kdna-assets/releases) | Official public `.kdna` works: bilingual *AIKDNA Whitepaper* `v2.1.0` (`CC BY 4.0`, 40 judgments · [CDN mirror](https://dl.aikdna.com/whitepaper/latest.json)) plus bilingual `human-writing-system` `v1.0.1` and `code-review-system` `v1.0.2` (`Apache-2.0`, 22 judgments each) |
+| [`aikdna/kdna-work`](https://github.com/aikdna/kdna-work) | [`v0.1.6`](https://github.com/aikdna/kdna-work/releases/tag/v0.1.6) (Public preview) | Open-source (`Apache-2.0`) local-first desktop workstation for using `.kdna` files with an AI agent. Runs locally with your own model (BYO-LLM / Ollama, account-free local use; optional `AIKDNA ID` for cross-device sharing). |
+| [`aikdna/kdna-reader-releases`](https://github.com/aikdna/kdna-reader-releases) | [`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33) | Signed & Apple-notarized macOS Apple Silicon **KDNA Reader** binary releases (`6.36 MB`) and SHA-256 checksums (free offline built-in Whitepaper & local `.kdna`; optional free `AIKDNA ID` for multi-tab comparison) |
 
 ---
 
@@ -27,12 +27,12 @@ Each `.kdna` work packages structured judgments—question, core claim, reasonin
 # Download an official bilingual exemplar and browse its 22-judgment catalog
 curl -fsSLo kdna-code-review-system-1.0.2.en.kdna \
   https://aikdna.com/downloads/exemplars/v1/kdna-code-review-system-1.0.2.en.kdna
-npx -y @aikdna/kdna-cli@0.47.3 read kdna-code-review-system-1.0.2.en.kdna \
+npx -y @aikdna/kdna-cli@latest read kdna-code-review-system-1.0.2.en.kdna \
   --mode catalog --allow-read --format human
 ```
 
 > **China npm mirror:** place `--registry` before `-y`:
-> `npx --registry=https://registry.npmmirror.com -y @aikdna/kdna-cli@0.47.3 read kdna-code-review-system-1.0.2.en.kdna --mode catalog --allow-read --format human`
+> `npx --registry=https://registry.npmmirror.com -y @aikdna/kdna-cli@latest read kdna-code-review-system-1.0.2.en.kdna --mode catalog --allow-read --format human`
 
 ---
 
